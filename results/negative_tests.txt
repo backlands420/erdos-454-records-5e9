@@ -1,0 +1,8 @@
+Negative tests of checks/chk454.c at N=10^7 (records file from rec454b):
+-- M_n of n=765401 changed 118 -> 116:
+RECORD MISMATCH n=765401 claimed M=116 p=11630503 got M=118 p=11630503
+FAILED: N=10000000, 20 claimed records (last n=2886673 M=148), max non-record witness radius 21971, failures 1
+-- record n=765401 deleted:
+UNCLAIMED RECORD n=2754442
+UNCLAIMED RECORD n=2762136
+FAILED: N=10000000, 19 claimed records (last n=2886673 M=148), max non-record witness radius 36344, failures 8

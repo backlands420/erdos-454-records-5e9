@@ -1,0 +1,3 @@
+wheel bitset: 10023876746 primes up to 252724684710; p_9999999999=252097800611; p_1e6=15485863
+VERIFIED: N=5000000000, 26 claimed records (last n=1655256640 M=284), max non-record witness radius 2183589, failures 0
+elapsed 138 s
